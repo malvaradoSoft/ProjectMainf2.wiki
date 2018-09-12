@@ -1,13 +1,13 @@
-Estado del Arte
+# Estado del Arte
 
-Author (s):Medina Gloop A.
-Títle of paper: Sistema de monitoreo 
-Journal: Sistema crítico para algunas empresas
-Volume (issue): 1
-pag – pag (year): 90-110 (2014).
+### Author (s):Medina Gloop A.
+### Títle of paper: Sistema de monitoreo 
+### Journal: Sistema crítico para algunas empresas
+### Volume (issue): 1
+### pag – pag (year): 90-110 (2014).
 
 
-Problema que el autor desea resolver                                                                            (0.5 página)
+### Problema que el autor desea resolver                                                                            (0.5 página)
 
 El principal problema según el autor es el termino monitoreo ya que suele estar asociado por video y cámaras de seguridad, sin embargo, cuando se trata de un sistema de control y seguimiento de los equipos de misión crítica, su definición se asocia con hardware, software y procesos organizacionales que permitan conocer el estado actual de esa infraestructura para que le de continuidad a cualquier empresa.
 
@@ -15,7 +15,7 @@ Las empresas pueden perder entre 5% y 10% de sus ingresos por alguna falla en su
 
 La gran mayoría de empresas en Perú y Latinoamérica no cuentan con sistemas de monitoreo que puedan garantizar el funcionamiento óptimo de su infraestructura, lo que conlleva a las empresas estar en riesgo de continuidad en sus operaciones financieras y estratégicas.
 
-Importancia del problema                                                                       	         (0.5 página)
+### Importancia del problema                                                                       	         (0.5 página)
 
 Este marco de trabajo debe poner en alerta a las empresas o compañías que se preocupen por el envió y salida de sus datos, la interconexión entrelazadas con sus datas centers y las aplicaciones de copias de seguridad para que mantengan su información remota en el cual no consideran hoy en día como parte de riesgo ya que solo ven lo poco de ingresos que hay en la empresa.
 
@@ -24,7 +24,7 @@ Lo cual puede provocar que los tiempos de respuestas sean más largos, generando
 El sistema de monitoreo es muy eficaz dentro de una plataforma bien organizada para ello las empresas tienen que invertir y así obtener mejores manejos en sus plantillas a la vez sus ingresos anuales y mensuales.
 
 La problemática descrita, centrada en la necesidad de contar con datos oportunos y confiables para la definición precisa de los indicadores clave de los sistemas de monitoreo y evaluación, puede ser enfrentada a partir de diversas técnicas. [1]
-Estado del arte que hace el autor 						   (1 a 2 página)
+### Estado del arte que hace el autor 						   (1 a 2 página)
 
 Cualquier organización cuya operación implique procesos de misión requiere de estos sistemas de monitoreo y gestión, aunque, tradicionalmente, son las áreas de operación y mantenimiento quienes se encargan de gestionarlos. 
 
@@ -43,7 +43,7 @@ La empresa necesita un sistema de monitorización que esté basado en los proces
 El evalúo de riesgo implica la identificación del riesgo, el análisis del riesgo, y la priorización del riesgo. El control del riesgo implica planeación de la gerencia de riesgo, la resolución del riesgo, y monitoreo del riesgo. Un riesgo del software es, [6] en una Construcción para describir riesgo en el desarrollo de un riesgo es una combinación de un acontecimiento anormal o incidente y las consecuencias de ese acontecimiento o incidente de los operadores del sistema, usuarios o ambiente. 
 
 
-Motivación del autor (críticas del autor a otros trabajos)			(0.5 página)
+### Motivación del autor (críticas del autor a otros trabajos)			(0.5 página)
 
 La motivación del estado del arte se basa en conocer un poco más de los sistemas de monitoreo, que tan útil son estos sistemas en las empresas y sobre todo que impacto tienen en las organizaciones para un buen desempeño laboral y económico
 
@@ -53,7 +53,7 @@ Esto de no tener un buen sistema ha generado diversas críticas sobre todo en Co
 
 Por último, se busca no solo resolver la necesidad de monitoreo que tienen las empresas sino también ayudarlas a crear una cultura de la medición y la prevención, que les permita contar con estadísticas y patrones que determinen el normal funcionamiento de sus procesos para que puedan predecir, atender y controlar riesgos
 
-Descripción del aporte del autor 						(1.5 - 2 páginas)
+### Descripción del aporte del autor 						(1.5 - 2 páginas)
 
 A partir de lo investigado existen varias empresas que están usando el sistema de monitoreo y para ser utilizados por diferentes plataformas, por ejemplo, las transacciones online bancarias se pueden ejecutar en un dispositivo con alta seguridad y confiabilidad para evitar el robo de la información pertinente. 
 
@@ -68,13 +68,19 @@ La planificación y ejecución de sistema de monitoreo se suponen un reto para e
 Los sistemas de monitoreo se encuentran en las enormes empresas generando cantidad de datos estructurado y no estructurados por las aplicaciones y sistemas de la empresa.
 
 Ahora que muchas de las empresas cuentan con un buen sistema que los respalda hay mucho éxito dentro de la organización y existe un buen clima laboral.
-Bibliografía
 
-[1] 	M. Gloop y L. Medina Gloop, SISTEMA DE MONITOREO Y EVALUACION HACIA LA MEJORA CONTINUA DE LA PLANIFICACION, COLOMBIA, 2014. 
-[2] 	SUAREZ, «PORTAFOLIO,» 2015. [En línea]. Available: http://www.portafolio.co/economia/el-sistema-de-monitoreo-un-tema-critico-para-las-empresas-511145. [Último acceso: SETIEMBRE 2018].
-[3] 	D. Castellón, «Sistemas de monitoreo y evaluacion para las empresas,» 2017.
-[4] 	D. G.Banda, «INFOGREMIO - PORTAL DE SEGURIDAD ELECTRONICA,» [En línea]. Available: http://gremioseguridad.com/electronica/el-nuevo-gran-negocio-para-las-empresas-de-monitoreo-human-monitoring/.
-[5] 	J. Sáinz, Revoluciones Tecnologicas, 2014, pp. 75-78.
+## Bibliografía
+
+[1] 	M. Gloop y L. Medina Gloop, SISTEMA DE MONITOREO Y EVALUACION HACIA LA MEJORA CONTINUA DE LA PLANIFICACION, COLOMBIA, 2014.
+
+[2] 	SUAREZ, «PORTAFOLIO,» 2015. [En línea]. Available: http://www.portafolio.co/economia/el-sistema-de-monitoreo-un-tema-critico-para-las-empresas-511145. [Último acceso: SETIEMBRE 2018]. 
+
+[3] 	D. Castellón, «Sistemas de monitoreo y evaluacion para las empresas,» 2017. 
+
+[4] 	D. G.Banda, «INFOGREMIO - PORTAL DE SEGURIDAD ELECTRONICA,» [En línea]. Available: http://gremioseguridad.com/electronica/el-nuevo-gran-negocio-para-las-empresas-de-monitoreo-human-monitoring/. 
+
+[5] 	J. Sáinz, Revoluciones Tecnologicas, 2014, pp. 75-78. 
+
 [6] 	D. Gluch, Evaluacion de riesgos - Sistemas de Monitoreo. 
 
 
