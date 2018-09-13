@@ -1,20 +1,20 @@
-Estado del Arte
+# Estado del Arte
 
-Author (s):Patrick E.Clark, Douglas E. Jhonson, Mark.A, Kniep
-Títle of paper: Un sistema de seguimiento de los animales de bajo costo y basado en GPS 
-Journal: Sistemas de Localización basados en GPS.
-Volume (issue): 3
-pag – pag (year): 59-105 (2006).
+## Author (s):Patrick E.Clark, Douglas E. Jhonson, Mark.A, Kniep
+## Títle of paper: Un sistema de seguimiento de los animales de bajo costo y basado en GPS 
+## Journal: Sistemas de Localización basados en GPS.
+## Volume (issue): 3
+## pag – pag (year): 59-105 (2006).
 
 
-Problema que el autor desea resolver                                                                            (0.5 página)
+### Problema que el autor desea resolver                                                                            (0.5 página)
 
 Comercialmente los sistemas de seguimiento disponibles carecen de la capacidad de almacenamiento de datos necesarios para recopilar datos de ubicación con frecuencia animal (por ejemplo, intervalos de 15 minutos o menos) durante períodos de despliegue a largo plazo (por ejemplo, 1 año o más).
 Algunos sistemas comerciales tienen capacidades de descarga remota de datos, lo que reduce la necesidad de recuperar los animales marcados para la recuperación de datos, pero estos sistemas de descarga de datos a través de satélite (Argos), sistema global para comunicaciones móviles (GSM) de telefonía celular, o frecuencias de radio telemetría.
 Los sistemas de satélite son excesivamente caros, y la cobertura celular GSM es extremadamente limitado dentro de los Estados Unidos. sistemas basados en radio utilizan de banda estrecha frecuencias muy-alto o ultra-altas que requieren que el usuario obtenga asignaciones de frecuencia.
 Ninguno de estos sistemas existentes se ha diseñado para proporcionar acceso a los datos en tiempo real continua.
 
-Importancia del problema                                                                       	         (0.5 página)
+### Importancia del problema                                                                       	         (0.5 página)
 
 El Sistema de Clark GPS de seguimiento de animales (Clark ATS) fue desarrollado para satisfacer las demandas cambiantes de los etólogos animales, ecologistas, gestores de recursos naturales, y los productores de ganado. 
 
@@ -25,7 +25,7 @@ Estas radios también transmiten, en un intervalo de tiempo definido por el usua
 
 
 
-Estado del arte que hace el autor  						    (1 a 2 página)
+### Estado del arte que hace el autor  						    (1 a 2 página)
 
 Los costos de los collares de localización GPS comerciales limitan severamente el tamaño de la muestra (es decir, los animales individuales) y el poder estadístico que los investigadores tienen disponible para estudios de ecología animal y la ecología.
 Los collares GPS comerciales también tienen limitaciones de almacenamiento de datos que dificultan la recogida de datos de localización con una frecuencia alta temporal (por ejemplo, cada 15 minutos o menos) durante períodos largos de implementación (hasta 1 año o más). [1]
@@ -48,7 +48,7 @@ Dentro de este sistema también pueden considerarse los sistemas sónicos donde 
 
 
 
-Motivación del autor (críticas del autor a otros trabajos)			(0.5 página)
+### Motivación del autor (críticas del autor a otros trabajos)			(0.5 página)
 
 Los usuarios de estos sistemas de seguimiento deben obtener una asignación de frecuencia de banda estrecha para cada radio antes del despliegue.
 
@@ -60,7 +60,7 @@ Estos requisitos no sólo aseguran la transmisión de datos con éxito a pesar d
 
 Gama de pruebas de transceptores de radio de espectro ensanchado contenidas en el Clark ATS reveló que los collares construidos con la antena de radio totalmente extendido fuera del collar de bandas eran capaces de transmitir con éxito los paquetes de datos de localización GPS a una estación base de más de 24 km (línea -en vista). Collares con la antena totalmente cerrado entre las 2 capas del collar de bandas eran capaces de transmisiones exitosas a cabo de 8 km.
 
-Descripción del aporte del autor 						(1.5 - 2 páginas)
+### Descripción del aporte del autor 						(1.5 - 2 páginas)
 
 El sistema de seguimiento de animales Clark GPS incluye collares de rastreo basados en GPS y A, estación base móvil de mano. 
 Los principales componentes de los collares de rastreo incluyen un ordenador de una placa con una ranura para tarjeta de memoria (CompactFlash), un receptor GPS de 16 canales, y un transceptor de radio de espectro expandido. 
@@ -71,11 +71,14 @@ El collar de seguimiento recoge y almacena los datos con marca de tiempo para el
 
 
 Colocar las referencias bibliográficas referenciadas en este informe		(0.5 página)
-Bibliografía
+### Bibliografía
 
-[1] 	L. Mech y V. Keuchle, Un collar para la fijacion de transmisores de radio. 
-[2] 	C. y. S. A. Schwartz, Tencologia Gps. 
-[3] 	G. y. R. G. Blanco, Analisis de Datos. 
+[1] 	L. Mech y V. Keuchle, Un collar para la fijacion de transmisores de radio.
+
+[2] 	C. y. S. A. Schwartz, Tencologia Gps.
+
+[3] 	G. y. R. G. Blanco, Analisis de Datos.
+
 [4] 	W. Regelin, La telemetría por Satelite. una herramienta para la investigación. 
 
 
